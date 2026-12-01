@@ -1,0 +1,17 @@
+{
+  "name": "ua-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An AI agent that checks paid user acquisition every day, proposes sized changes to live campaigns in Slack, and applies them only after a person approves.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node scripts/demo.js",
+    "mcp": "node src/mcp/server.js",
+    "check:llm-imports": "node scripts/check-llm-imports.js",
+    "leak-scan": "bash scripts/leak-scan.sh"
+  }
+}
